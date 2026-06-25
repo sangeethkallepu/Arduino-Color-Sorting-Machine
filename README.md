@@ -19,10 +19,7 @@ This project is an Arduino-based color sorting system that detects the color of 
 - Power Supply
 - Colored Objects for Testing
 
-## Circuit Diagram
-Add the circuit diagram image in this section.
 
-![Circuit Diagram](Circuit_Diagram/circuit.png)
 
 ## Working Principle
 1. The color sensor scans the object placed in front of it.
@@ -45,10 +42,7 @@ Color-Sorting-Using-Arduino/
 
 ## Installation
 1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/Color-Sorting-Using-Arduino.git
-   ```
-
+  
 2. Open the Arduino sketch in Arduino IDE.
 
 3. Connect the Arduino and required components according to the circuit diagram.
@@ -61,10 +55,10 @@ Color-Sorting-Using-Arduino/
 Add images or videos of the project in operation.
 
 ### Project Setup
-![Setup](Images/setup.jpg)
+
 
 ### Working Demo
-![Working](Images/working.jpg)
+
 
 ## Applications
 - Industrial automation
@@ -82,5 +76,4 @@ Add images or videos of the project in operation.
 ## Author
 Sangeeth Kallepu
 
-## License
-This project is open-source and available under the MIT License.
+
